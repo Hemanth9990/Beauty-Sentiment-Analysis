@@ -1,4 +1,84 @@
-\# Beauty \& Skincare Customer Sentiment Analysis
+
+---
+
+## Week 2 – Beauty Brand Sentiment Analysis
+
+### Project Overview
+
+This project analyzes 40,246 Sephora beauty and skincare
+customer reviews using rating-based and NLP-based
+sentiment analysis.
+
+### Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- NLTK VADER
+
+### Project Workflow
+
+1. Dataset inspection
+2. Data cleaning
+3. Duplicate detection and removal
+4. Dataset merging
+5. Rating-based sentiment analysis
+6. NLP-based sentiment analysis
+7. Brand sentiment analysis
+8. Data visualization
+9. Sentiment comparison
+
+### Analysis Results
+
+| Sentiment | Rating-Based | NLP-Based |
+|-----------|-------------|-----------|
+| Positive  | 69.44%      | 81.18%    |
+| Negative  | 22.37%      | 14.84%    |
+| Neutral   | 8.19%       | 3.98%     |
+
+### Key Findings
+
+- Total reviews analyzed: 40,246
+- Sentiment agreement: 75.35%
+- Positive sentiment was the dominant category.
+- Identified brands with positive and negative customer sentiment.
+
+### Visualizations
+
+#### Overall Sentiment
+![Overall Sentiment](week2_final/figures/overall_sentiment.png)
+
+#### Top 10 Brands
+![Top 10 Brands](week2_final/figures/top_10_brands.png)
+
+#### Negative Sentiment Brands
+![Negative Sentiment](week2_final/figures/negative_sentiment_brands.png)
+
+#### Rating vs NLP
+![Rating vs NLP](week2_final/figures/rating_vs_nlp.png)
+
+#### Sentiment Agreement
+![Sentiment Agreement](week2_final/figures/sentiment_agreement.png)
+
+#### Sentiment Heatmap
+![Sentiment Heatmap](week2_final/figures/sentiment_heatmap.png)
+
+### Internship Report
+
+[Download Week 2 Report](week2_final/YuvaIntern_Week_2_Beauty_Sentiment_Report.docx)
+
+### Learning Outcomes
+
+- Data preprocessing
+- Natural Language Processing (NLP)
+- Sentiment classification
+- Exploratory Data Analysis
+- Data visualization
+- Brand performance analysis
+
+---\# Beauty \& Skincare Customer Sentiment Analysis
 
 
 
