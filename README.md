@@ -326,3 +326,37 @@ GitHub: \[Hemanth9990](https://github.com/Hemanth9990)
 
 \*Developed as a beginner Data Science project for learning and practical analysis.\*
 
+
+## Week 3 – Data Preprocessing and Visualization
+
+### Tasks Completed
+- Data cleaning
+- Missing value handling
+- Duplicate record removal
+- Outlier detection using IQR
+- Data normalization using MinMaxScaler
+- Exploratory data visualization
+
+### Data Cleaning Results
+
+| Description | Count |
+|---|---:|
+| Original Product Records | 4256 |
+| Cleaned Product Records | 4256 |
+| Original Review Records | 40324 |
+| Cleaned Review Records | 40294 |
+| Duplicate Reviews Removed | 30 |
+
+### Visualizations
+- Price Distribution
+- Top Brands
+- Rating Distribution
+- Correlation Heatmap
+
+### Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
